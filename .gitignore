@@ -1,0 +1,38 @@
+ml_classifier.egg-info
+data/raw/raw.csv
+
+test_preprocessed.csv
+train_preprocessed.csv
+[features]_mean_imputer.joblib
+
+
+
+data/processed/test_processed.csv
+data/processed/train_processed.csv
+
+artifacts/\[features]_mean_imputer.joblib
+artifacts/\[features]_scaler.joblib
+artifacts/\[target]_one_hot_encoder.joblib
+
+models/model.keras
+
+metrics/training.json
+metrics/evaluation.json
+
+
+
+# Python
+ml_classifier.egg-info
+__pycache__
+
+# Data
+data/**/*.csv
+
+# Artifacts
+artifacts/*.joblib
+
+# Models
+models/*.keras
+
+# Metrics
+metrics/*.json
